@@ -1,2 +1,0 @@
-# NEMO
-Natalies Environment Monitor
