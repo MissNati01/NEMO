@@ -1,0 +1,16 @@
+.footer {
+  background-color: rgb(188, 209, 217);
+}
+
+@media (prefers-color-scheme: dark) {
+  .footer {
+    background-color: rgb(55, 79, 88);
+  }
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
