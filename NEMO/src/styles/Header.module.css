@@ -1,0 +1,45 @@
+.header {
+  background-color: rgb(188, 209, 217);
+}
+
+@media (prefers-color-scheme: dark) {
+  .header {
+    background-color: rgb(55, 79, 88);
+  }
+}
+
+.title {
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  font-family: "Curve", cursive;
+  color: rgb(52, 52, 138);
+}
+
+@media (prefers-color-scheme: dark) {
+  .title {
+    color: rgb(93, 95, 190);
+  }
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px;
+  position: relative;
+}
+
+.back {
+  font-size: 24px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+.settings {
+  font-size: 24px;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
