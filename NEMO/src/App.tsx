@@ -10,15 +10,16 @@ import Settings from "./pages/Settings";
 
 function App() {
   return (
-    <div>
+    <div className="app">
       <Header />
-
-      <Routes>
-        <Route path="/" element={<Login />} />
-        <Route path="/main" element={<Main />} />
-        <Route path="/location" element={<Location />} />
-        <Route path="/settings" element={<Settings />} />
-      </Routes>
+      <div className="content">
+        <Routes>
+          <Route path="/" element={<Login />} />
+          <Route path="/main" element={<Main />} />
+          <Route path="/location" element={<Location />} />
+          <Route path="/settings" element={<Settings />} />
+        </Routes>
+      </div>
       <Footer />
     </div>
   );
