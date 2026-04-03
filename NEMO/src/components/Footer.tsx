@@ -15,6 +15,10 @@ function Footer() {
             style={{ width: "30px", height: "30px" }}
           />
         </a>
+        <div>
+          <p>Call me, beep me, if you wanna reach me.</p>
+          <p>When you wanna page me, it's ok.</p>
+        </div>
       </div>
     </footer>
   );
