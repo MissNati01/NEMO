@@ -1,0 +1,27 @@
+.link {
+  width: 90%;
+  border-radius: 16px;
+  border: 2px solid rgb(113, 140, 150);
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+
+  transition: 0.2s;
+
+  text-decoration: none;
+}
+
+@media (width<600px) {
+  .link {
+    width: 50%;
+  }
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  height: 150px;
+}
